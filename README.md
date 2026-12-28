@@ -1,9 +1,9 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:0077B5&height=120&section=header&text=Amit%20Ranjan%20Maurya&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%"/>
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=AI+Agents+%26+Automation+Builder;Founder+%40+InvoServ;Automating+Manual+Business+Workflows" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=AI+Agents+%26+Automation+Builder;Founder+%40+InvoServ;Automating+Manual+Business+Workflows" alt="Typing SVG" />
 🤖 I help businesses stop doing manual work — with AI agents & automation
 <p align="center">
-  <a href="https://amitranjanmaurya.in"><img src="https://img.shields.io/badge/Portfolio-amitranjanmaurya.com-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://amitranjanmaurya.in"><img src="https://img.shields.io/badge/Portfolio-amitranjanmaurya.in-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/amitranjanmaurya"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:amitranjanmaurya10@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
@@ -94,13 +94,15 @@ Backend & Tools
 
 📊 GitHub Analytics
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=AmitRanjanMaurya&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs?username=AmitRanjanMaurya&show_icons=true&theme=radical&layout=compact&hide_border=true&langs_count=8" alt="Top Languages"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=AmitRanjanMaurya&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=AmitRanjanMaurya&show_icons=true&theme=radical&layout=compact&hide_border=true&langs_count=8" alt="Top Languages"/>
+  <br/>
+  <img width="70%" src="https://streak-stats.demolab.com/?user=AmitRanjanMaurya&theme=radical&hide_border=true" alt="GitHub Streak"/>
 </div>
 
 <div align="center">
 💬 Working on automation, AI agents, or a product that needs both?
-<a href="https://amitranjanmaurya.com"><img src="https://img.shields.io/badge/🌐_amitranjanmaurya.com-00D9FF?style=for-the-badge" alt="Website"/></a>
+<a href="https://amitranjanmaurya.in"><img src="https://img.shields.io/badge/🌐_amitranjanmaurya.in-00D9FF?style=for-the-badge" alt="Website"/></a>
 <a href="https://linkedin.com/in/amitranjanmaurya"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:amitranjanmaurya10@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:00D9FF&height=80&section=footer" width="100%"/>
