@@ -32,6 +32,24 @@ Currently: building AI agents & n8n workflows · pursuing an MBA in Business Ana
 </tr>
 </table>
 
+🎯 What I Bring to the Table
+<table>
+<tr>
+<td width="50%" valign="top">
+🤖 AI Agents & Automation<br/>Agents and n8n workflows that remove repetitive manual business work.
+✨ Full Stack Development<br/>End-to-end application development from concept to deployment.
+🏗️ Scalable Architecture<br/>Designing robust and maintainable systems.
+📱 Cross-Platform Solutions<br/>Web, Mobile, and Progressive Web Apps.
+</td>
+<td width="50%" valign="top">
+🔧 Modern Tech Stack<br/>Latest frameworks and industry best practices.
+🤝 Team Collaboration<br/>Agile methodologies and effective communication.
+🎓 Continuous Learning<br/>Staying updated with emerging technologies.
+📈 Current Focus<br/>MBA in Business Analytics (expected May 2027) · Advanced AI agent patterns · Automation projects for businesses.
+</td>
+</tr>
+</table>
+
 🚀 Featured Projects
 <table>
 <tr>
@@ -82,6 +100,8 @@ Frontend & Mobile
 !React !Next.js !TypeScript !JavaScript !Flutter
 Backend & Tools
 !Node.js !Django !FastAPI !MongoDB !MySQL !Git !Linux
+Languages, Design & More
+!Java !C !C++ !HTML5 !CSS3 !Bootstrap !Android !Oracle !VS Code !Photoshop !Illustrator
 </div>
 
 🎓 Certifications & Publication
@@ -91,6 +111,33 @@ Backend & Tools
 <img src="https://img.shields.io/badge/Bootstrap_4-Front--End_Web_UI-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap 4"/>
 📄 Publication: Sentiment Analysis Using NLP
 </div>
+
+💡 Why Work With Me?
+🎯 Quality Focused
+🚀 Fast Learner
+🤝 Team Player
+💪 Problem Solver
+Writing clean, maintainable code
+Quickly adapting to new technologies
+Excellent communication skills
+Creative solutions to complex challenges
+<table>
+<tr>
+<td width="50%" valign="top">
+🎯 Always Ready For
+✅ Automation Projects for Businesses<br/>
+✅ Freelance Projects<br/>
+✅ Open Source Collaboration<br/>
+✅ Technical Discussions<br/>
+✅ Knowledge Sharing
+</td>
+<td width="50%" valign="top">
+💭 Philosophy
+"Great software is built by great people working together."
+⭐ If you find my work interesting, let's connect and create something amazing together!
+</td>
+</tr>
+</table>
 
 📊 GitHub Analytics
 <div align="center">
