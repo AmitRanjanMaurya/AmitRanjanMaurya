@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=AI+Agents+%26+Automation+Builder;Founder+%40+InvoServ;Automating+Manual+Business+Workflows" alt="Typing SVG" />
 🤖 I help businesses stop doing manual work — with AI agents & automation
 <p align="center">
-  <a href="https://amitranjanmaurya.com"><img src="https://img.shields.io/badge/Portfolio-amitranjanmaurya.com-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://amitranjanmaurya.in"><img src="https://img.shields.io/badge/Portfolio-amitranjanmaurya.com-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/amitranjanmaurya"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:amitranjanmaurya10@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
